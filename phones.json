@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "price": 1199,
+    "rating": 4.9,
+    "stock": 12,
+    "image": "https://images.unsplash.com/photo-1695048133625-8e33144e9447",
+    "description": "Apple iPhone 15 Pro with A17 Pro chip, titanium frame, and ProMotion OLED display."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 Ultra",
+    "brand": "Samsung",
+    "price": 1099,
+    "rating": 4.8,
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1675865399440-3b9a5c3c8b7f",
+    "description": "The ultimate Android phone with Snapdragon 8 Gen 3, 200MP camera, and S-Pen."
+  },
+  {
+    "id": 3,
+    "name": "Google Pixel 9 Pro",
+    "brand": "Google",
+    "price": 999,
+    "rating": 4.7,
+    "stock": 18,
+    "image": "https://images.unsplash.com/photo-1603898037225-1be1b6d8f5e8",
+    "description": "Flagship Pixel with Tensor G4 chip, best-in-class camera, and clean Android 15 experience."
+  },
+  {
+    "id": 4,
+    "name": "OnePlus 12",
+    "brand": "OnePlus",
+    "price": 849,
+    "rating": 4.6,
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1611078489935-0b67fdf5b9cc",
+    "description": "Powerful performance and fast charging with OxygenOS and 120Hz AMOLED display."
+  },
+  {
+    "id": 5,
+    "name": "Xiaomi 14 Pro",
+    "brand": "Xiaomi",
+    "price": 799,
+    "rating": 4.5,
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1616486884829-2b46c1b1fd9d",
+    "description": "Xiaomi flagship featuring Leica optics and Snapdragon 8 Gen 3."
+  },
+  {
+    "id": 6,
+    "name": "Realme GT 6 Pro",
+    "brand": "Realme",
+    "price": 699,
+    "rating": 4.4,
+    "stock": 22,
+    "image": "https://images.unsplash.com/photo-1621862991508-3f7a1d934b04",
+    "description": "Stylish phone with AMOLED display and lightning-fast charging."
+  },
+  {
+    "id": 7,
+    "name": "Oppo Find X7",
+    "brand": "Oppo",
+    "price": 899,
+    "rating": 4.5,
+    "stock": 17,
+    "image": "https://images.unsplash.com/photo-1606813902769-915df82e3b09",
+    "description": "Premium design with periscope camera and ultra-fast 100W charging."
+  },
+  {
+    "id": 8,
+    "name": "Vivo X100 Pro",
+    "brand": "Vivo",
+    "price": 949,
+    "rating": 4.6,
+    "stock": 15,
+    "image": "https://images.unsplash.com/photo-1611079551925-72b29f2743ed",
+    "description": "Exceptional Zeiss camera system and MediaTek Dimensity 9300 chip."
+  },
+  {
+    "id": 9,
+    "name": "Asus ROG Phone 8",
+    "brand": "Asus",
+    "price": 1199,
+    "rating": 4.8,
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1606813579353-3f6ef7f4382c",
+    "description": "Ultimate gaming phone with Snapdragon 8 Gen 3 and 165Hz AMOLED display."
+  },
+  {
+    "id": 10,
+    "name": "Nothing Phone (2)",
+    "brand": "Nothing",
+    "price": 749,
+    "rating": 4.5,
+    "stock": 28,
+    "image": "https://images.unsplash.com/photo-1693894655464-c3e2d5e58b5a",
+    "description": "Transparent design, Glyph interface, and clean Android experience."
+  },
+  {
+    "id": 11,
+    "name": "Sony Xperia 1 VI",
+    "brand": "Sony",
+    "price": 1099,
+    "rating": 4.7,
+    "stock": 8,
+    "image": "https://images.unsplash.com/photo-1603899458789-061c9efcd6cf",
+    "description": "Professional-grade camera and 4K HDR OLED display."
+  },
+  {
+    "id": 12,
+    "name": "Motorola Edge 50 Pro",
+    "brand": "Motorola",
+    "price": 699,
+    "rating": 4.3,
+    "stock": 35,
+    "image": "https://images.unsplash.com/photo-1611079551530-5a1efb9b8e62",
+    "description": "Fast, clean Android with 125W TurboPower charging."
+  },
+  {
+    "id": 13,
+    "name": "Infinix Zero Ultra",
+    "brand": "Infinix",
+    "price": 499,
+    "rating": 4.2,
+    "stock": 50,
+    "image": "https://images.unsplash.com/photo-1584824486539-53bb4646bdbc",
+    "description": "Feature-rich midrange phone with 180W fast charging."
+  },
+  {
+    "id": 14,
+    "name": "Tecno Phantom X3",
+    "brand": "Tecno",
+    "price": 459,
+    "rating": 4.1,
+    "stock": 42,
+    "image": "https://images.unsplash.com/photo-1580910051073-b7b9d8c2c75d",
+    "description": "Affordable smartphone with AMOLED display and curved glass design."
+  },
+  {
+    "id": 15,
+    "name": "Nokia X50",
+    "brand": "Nokia",
+    "price": 599,
+    "rating": 4.0,
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1610986603162-0a9b70d35a03",
+    "description": "Durable build with PureView camera and clean Android One OS."
+  }
+]
